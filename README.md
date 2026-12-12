@@ -1,5 +1,8 @@
 # wavenerd-deck
 
+> [!IMPORTANT]
+> Moved to [wavenerd monorepo](https://github.com/0b5vr/wavenerd/tree/dev/packages/wavenerd-deck)
+
 [![npm](https://img.shields.io/npm/v/@0b5vr/wavenerd-deck?logo=npm&style=flat-square)](https://www.npmjs.com/package/@0b5vr/wavenerd-deck)
 
 The GLSL live-coding deck engine for [Wavenerd](https://github.com/0b5vr/wavenerd).
